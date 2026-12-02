@@ -8,8 +8,8 @@ This repository hosts the supporting engineering evidence and appendices referen
 
 | Essay Reference | File / Link | Description |
 | :--- | :--- | :--- |
-| **Appendix 1: Project Log** | [`VIP_Logbook.pdf`](./VIP_Logbook.pdf) | Chronological engineering logbook (October–November 2026) covering initial scoping, actuator/power specifications, meeting reflections, and firmware milestones. |
-| **Appendix 5: STM32 Firmware** | [`/firmware`](./firmware) | Embedded C source and header files for closed loop DC motor position control on an STM32F411RE Nucleo microcontroller. |
+| **Appendix 1: Project Log** | [`VIP_Logbook.pdf`](./VIPLogbook.pdf) | Chronological engineering logbook (October–November 2026) covering initial scoping, actuator/power specifications, meeting reflections, and firmware milestones. |
+| **Appendix 5: STM32 Firmware** | [`/code`](./code) | Embedded C source and header files for closed loop DC motor position control on an STM32F411RE Nucleo microcontroller. |
 | **Appendix 6: Motor Demonstration Video** | [Motor Compilation (YouTube)](https://youtu.be/ucdARdAvHgM) | Video compilation demonstrating startup hard-stop homing and closed loop proportional position control across commanded angle steps. |
 
 ---
